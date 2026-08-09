@@ -1,0 +1,50 @@
+.about-course {
+    padding-top: 48px;
+}
+
+.about-content {
+    display: flex;
+    align-items: flex-start;
+}
+
+.about-text {
+    width: 570px;
+}
+
+.about-text h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    width: 500px;
+    color: #787a80;
+    font-size: 9px;
+    line-height: 1.65;
+    margin-bottom: 7px;
+}
+
+.about-text h3 {
+    margin-top: 24px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.learn-list {
+    list-style: none;
+}
+
+.learn-list li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 7px;
+    color: #787a80;
+    font-size: 9px;
+}
+
+.learn-list li::before {
+    position: absolute;
+    top: -1px;
+    color: #ff3f3a;
+    font-size: 10px;
+}

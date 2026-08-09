@@ -1,0 +1,39 @@
+.benefit {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.benefit-content {
+    display: flex;
+}
+
+.benefit-title {
+    width: 365px;
+}
+
+.benefit-title h2 {
+    font-size: 20px;
+    line-height: 1.25;
+}
+
+.benefit-list {
+    width: 430px;
+    padding-top: 5px;
+}
+
+.benefit-list p {
+    position: relative;
+    padding-left: 17px;
+    margin-bottom: 11px;
+    color: #424551;
+    font-size: 7px;
+    line-height: 1.5;
+}
+
+.benefit-list span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #ff3f3a;
+    font-size: 9px;
+}

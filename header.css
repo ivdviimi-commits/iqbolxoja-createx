@@ -1,0 +1,61 @@
+.header {
+    height: 70px;
+    background-color: #ffd9d1;
+}
+
+.header-content {
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    text-decoration: none;
+    color: #1e212c;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.logo span {
+    color: #ff3f3a;
+}
+
+.nav {
+    display: flex;
+    margin-left: 55px;
+    gap: 28px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #424551;
+    font-size: 11px;
+}
+
+.nav a:hover {
+    color: #ff3f3a;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.consultation {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #ff3f3a;
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 600;
+    margin-right: 25px;
+}
+
+.login {
+    text-decoration: none;
+    color: #424551;
+    font-size: 11px;
+}

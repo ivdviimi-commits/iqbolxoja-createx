@@ -1,0 +1,107 @@
+.curator {
+    padding-top: 75px;
+    padding-bottom: 50px;
+}
+
+.curator-content {
+    display: flex;
+    align-items: flex-start;
+}
+
+.curator-image {
+    position: relative;
+    width: 365px;
+    height: 250px;
+    margin-left: 0;
+}
+
+.curator-image img {
+    position: absolute;
+    left: 45px;
+    top: 0;
+    width: 203px;
+    height: 238px;
+    object-fit: cover;
+    object-position: top;
+    background-color: #ffd02f;
+    z-index: 2;
+}
+
+.circle {
+    position: absolute;
+    border: 3px solid #ffeec7;
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 95px;
+    height: 95px;
+    left: -13px;
+    top: 5px;
+}
+
+.circle-two {
+    width: 75px;
+    height: 75px;
+    left: 0;
+    top: 15px;
+}
+
+.curator-info {
+    width: 420px;
+    padding-top: 3px;
+    margin-left: 10px;
+}
+
+.curator-label {
+    color: #424551;
+    font-size: 7px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.curator-info h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.curator-job {
+    color: #9a9ca5;
+    font-size: 8px;
+    margin-bottom: 15px;
+}
+
+.curator-stats {
+    margin-bottom: 16px;
+}
+
+.curator-stats p {
+    font-size: 8px;
+    color: #424551;
+    margin-bottom: 5px;
+}
+
+.curator-description {
+    width: 390px;
+    color: #787a80;
+    font-size: 8px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+.socials {
+    display: flex;
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.socials a {
+    text-decoration: none;
+    color: #787a80;
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.socials a:hover {
+    color: #ff3f3a;
+}

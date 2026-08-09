@@ -1,0 +1,159 @@
+.footer {
+    background-color: #1f2230;
+    color: #fff;
+}
+
+.footer-main {
+    padding: 45px 0 35px;
+}
+
+.footer-content {
+    display: flex;
+    align-items: flex-start;
+}
+
+.footer-about {
+    width: 250px;
+    margin-right: 45px;
+}
+
+.footer-logo {
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.footer-logo span {
+    color: #ff3f3a;
+}
+
+.footer-about > p {
+    color: #9a9ca5;
+    font-size: 7px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-socials a {
+    color: #9a9ca5;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.footer-socials a:hover {
+    color: #fff;
+}
+
+.footer-column {
+    width: 105px;
+    margin-right: 20px;
+}
+
+.footer-column h3,
+.newsletter h3 {
+    font-size: 9px;
+    letter-spacing: 0.3px;
+    margin-bottom: 14px;
+}
+
+.footer-column a {
+    display: block;
+    color: #9a9ca5;
+    text-decoration: none;
+    font-size: 8px;
+    margin-bottom: 10px;
+}
+
+.footer-column a:hover {
+    color: #fff;
+}
+
+.contact-column {
+    width: 125px;
+}
+
+.newsletter {
+    width: 200px;
+    margin-left: auto;
+}
+
+.newsletter form {
+    position: relative;
+    display: flex;
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.newsletter input {
+    width: 100%;
+    height: 24px;
+    padding: 0 30px 0 9px;
+    border: 1px solid #555866;
+    background-color: #353845;
+    color: #fff;
+    outline: none;
+    font-size: 7px;
+}
+
+.newsletter input::placeholder {
+    color: #b0b1b8;
+}
+
+.newsletter button {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 27px;
+    height: 24px;
+    border: none;
+    background-color: transparent;
+    color: #fff;
+    cursor: pointer;
+    font-size: 10px;
+}
+
+.newsletter p {
+    color: #9a9ca5;
+    font-size: 6px;
+    line-height: 1.5;
+}
+
+.footer-bottom {
+    background-color: #292c39;
+    height: 35px;
+}
+
+.footer-bottom-content {
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-bottom p {
+    color: #b4b5ba;
+    font-size: 7px;
+}
+
+.footer-bottom p span {
+    color: #ff3f3a;
+}
+
+.footer-bottom a {
+    color: #b4b5ba;
+    text-decoration: none;
+    font-size: 7px;
+}
+
+.footer-bottom a:hover {
+    color: #fff;
+}

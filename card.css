@@ -1,0 +1,51 @@
+.course-card {
+    width: 270px;
+    min-height: 225px;
+    margin-left: 20px;
+    margin-top: 0;
+    padding: 17px 15px;
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 12px 30px rgba(30, 33, 44, 0.08);
+}
+
+.card-item {
+    margin-bottom: 13px;
+}
+
+.card-item span {
+    display: block;
+    font-size: 7px;
+    font-weight: 700;
+    color: #424551;
+    margin-bottom: 4px;
+}
+
+.card-item strong {
+    display: block;
+    font-size: 10px;
+    color: #ff3f3a;
+    margin-bottom: 4px;
+}
+
+.card-item p {
+    color: #9a9ca5;
+    font-size: 7px;
+    line-height: 1.5;
+}
+
+.join-button {
+    display: block;
+    margin-top: 12px;
+    padding: 9px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    background-color: #ff3f3a;
+    font-size: 8px;
+    font-weight: 600;
+}
+
+.join-button:hover {
+    background-color: #e9332f;
+}

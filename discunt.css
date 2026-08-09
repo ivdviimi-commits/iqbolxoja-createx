@@ -1,0 +1,76 @@
+.discount {
+    margin-top: 60px;
+    padding: 18px 20px;
+    background-color: #ffd9d1;
+}
+
+.discount-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.discount-top h3 {
+    font-size: 12px;
+}
+
+.timer {
+    display: flex;
+    gap: 18px;
+}
+
+.timer div {
+    text-align: center;
+}
+
+.timer b {
+    display: block;
+    font-size: 9px;
+}
+
+.timer small {
+    font-size: 6px;
+    color: #424551;
+}
+
+.discount-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.discount-form label {
+    width: 170px;
+    color: #424551;
+    font-size: 6px;
+}
+
+.discount-form input {
+    display: block;
+    width: 100%;
+    height: 25px;
+    margin-top: 5px;
+    padding: 0 8px;
+    border: 1px solid #e2bdb6;
+    outline: none;
+    font-size: 7px;
+}
+
+.discount-form input:focus {
+    border-color: #ff3f3a;
+}
+
+.discount-form button {
+    width: 90px;
+    height: 25px;
+    border: none;
+    background-color: #ff3f3a;
+    color: white;
+    font-size: 7px;
+    cursor: pointer;
+}
+
+.discount-form button:hover {
+    background-color: #e8332f;
+}

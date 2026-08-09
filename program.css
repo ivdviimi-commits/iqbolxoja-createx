@@ -1,0 +1,66 @@
+.program {
+    padding-bottom: 70px;
+}
+
+.program-content {
+    display: flex;
+    align-items: flex-start;
+}
+
+.program-text {
+    width: 470px;
+}
+
+.program-text > h2 {
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.lesson {
+    display: flex;
+    align-items: flex-start;
+    padding: 8px 0;
+}
+
+.lesson > span {
+    width: 18px;
+    color: #ff3f3a;
+    font-size: 14px;
+}
+
+.lesson h4 {
+    font-size: 8px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.lesson h4 b {
+    color: #ff3f3a;
+    font-weight: 400;
+}
+
+.lesson p {
+    width: 410px;
+    color: #787a80;
+    font-size: 7px;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+
+.active-lesson {
+    padding-top: 0;
+}
+
+.program-image {
+    position: relative;
+    width: 330px;
+    height: 260px;
+    margin-left: 45px;
+    margin-top: 20px;
+}
+
+.program-image img {
+    width: 485px;
+    height: 380px;
+    object-fit: contain;
+}
